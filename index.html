@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON CORE | Premium Fitness Club</title>
+    <meta name="description"
+        content="Join Iron Core, the premium fitness club for those who demand excellence. Unleash your strength with professional coaching and elite equipment.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                <span class="logo-text">IRON<span>CORE</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#programs" class="nav-link">Programs</a>
+                <a href="#trainers" class="nav-link">Trainers</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn">
+                    <i class="fas fa-moon moon-icon"></i>
+                    <i class="fas fa-sun sun-icon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary nav-btn">Join Now</a>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=1600"
+                alt="Gym Background" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <span class="hero-badge">BEST FITNESS CLUB IN THE CITY</span>
+                <h1 class="hero-title">UNLEASH YOUR <span class="text-gradient">STRENGTH</span></h1>
+                <p class="hero-subtitle">Experience the ultimate fitness transformation with elite professional coaching
+                    and world-class equipment. Your journey to greatness starts here.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Join Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="#programs" class="btn btn-outline">Explore Programs</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Members</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>150+</h3>
+                        <p>Trainers</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">OUR PROGRAMS</span>
+                <h2 class="section-title">BUILD YOUR <span class="text-gradient">BEST SELF</span></h2>
+                <p class="section-subtitle">We offer a wide range of fitness programs designed to help you achieve your
+                    specific goals efficiently.</p>
+            </div>
+            <div class="program-grid">
+                <!-- Program Card 1 -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="program-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef03a7387b?auto=format&fit=crop&q=80&w=800"
+                            alt="Muscle Gain" class="program-img" loading="lazy">
+                        <div class="program-overlay">
+                            <a href="#" class="program-btn"><i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <span class="program-icon"><i class="fas fa-weight-hanging"></i></span>
+                        <h3 class="program-name">Muscle Gain</h3>
+                        <p>Build explosive power and functional muscle mass with our expert hypertrophy training.</p>
+                    </div>
+                </div>
+                <!-- Program Card 2 -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="program-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541534741688-6078c65b5a33?auto=format&fit=crop&q=80&w=800"
+                            alt="Fat Loss" class="program-img" loading="lazy">
+                        <div class="program-overlay">
+                            <a href="#" class="program-btn"><i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <span class="program-icon"><i class="fas fa-fire-alt"></i></span>
+                        <h3 class="program-name">Fat Loss</h3>
+                        <p>Burn calories and shed fat with our high-intensity HIIT and conditioning programs.</p>
+                    </div>
+                </div>
+                <!-- Program Card 3 -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="program-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=800"
+                            alt="Strength" class="program-img" loading="lazy">
+                        <div class="program-overlay">
+                            <a href="#" class="program-btn"><i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <span class="program-icon"><i class="fas fa-dumbbell"></i></span>
+                        <h3 class="program-name">Powerlifting</h3>
+                        <p>Master the squat, bench, and deadlift with techniques from professional powerlifters.</p>
+                    </div>
+                </div>
+                <!-- Program Card 4 -->
+                <div class="program-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="program-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&q=80&w=800"
+                            alt="Cardio" class="program-img" loading="lazy">
+                        <div class="program-overlay">
+                            <a href="#" class="program-btn"><i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <span class="program-icon"><i class="fas fa-running"></i></span>
+                        <h3 class="program-name">Elite Cardio</h3>
+                        <p>Improve your cardiovascular health and endurance with science-backed metabolic training.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / CTA -->
+    <section class="banner section-padding">
+        <div class="container banner-container">
+            <div class="banner-content" data-aos="fade-right">
+                <h2 class="banner-title">READY TO MAKE A <span class="text-gradient">CHANGE?</span></h2>
+                <p>Join IRON CORE today and get a free 7-day trial. Experience world-class training in a premium
+                    environment designed for peak performance.</p>
+                <div class="banner-features">
+                    <div class="b-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>State-of-the-art Equipment</span>
+                    </div>
+                    <div class="b-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Certified Personal Trainers</span>
+                    </div>
+                    <div class="b-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Luxury Spa & Locker Rooms</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+            </div>
+            <div class="banner-img" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&q=80&w=1200"
+                    alt="Gym Interior" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">EXPERT COACHES</span>
+                <h2 class="section-title">MEET OUR <span class="text-gradient">ELITE TRAINERS</span></h2>
+                <p class="section-subtitle">Learn from the best in the industry. Our trainers are athletes, champions,
+                    and experts dedicated to your success.</p>
+            </div>
+            <div class="trainer-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fe?auto=format&fit=crop&q=80&w=800"
+                            alt="Marcus Rodriguez" class="trainer-img" loading="lazy">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name">Marcus Rodriguez</h3>
+                        <p class="trainer-role">Head Strength Coach</p>
+                    </div>
+                </div>
+                <!-- Trainer 2 -->
+                <div class="trainer-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&q=80&w=800"
+                            alt="Elena Sokolov" class="trainer-img" loading="lazy">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name">Elena Sokolov</h3>
+                        <p class="trainer-role">Body Transformation Specialist</p>
+                    </div>
+                </div>
+                <!-- Trainer 3 -->
+                <div class="trainer-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&q=80&w=800"
+                            alt="David Chen" class="trainer-img" loading="lazy">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name">David Chen</h3>
+                        <p class="trainer-role">CrossFit & Cardio Expert</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">GALLERY</span>
+                <h2 class="section-title">OUR <span class="text-gradient">FACILITIES</span></h2>
+                <p class="section-subtitle">Take a look inside our premium facilities where champions are born.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="facility-3.jpg"
+                        alt="Gym Facility 1" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="facility-4.jpg"
+                        alt="Gym Facility 2" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="facility-6.jpg"
+                        alt="Gym Facility 3" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1574673130244-c707e9d89427?auto=format&fit=crop&q=80&w=1200"
+                        alt="Gym Facility 4" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1518611012118-296055a5ec44?auto=format&fit=crop&q=80&w=1200"
+                        alt="Gym Facility 5" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1599058917232-d750c1859d7c?auto=format&fit=crop&q=80&w=1200"
+                        alt="Gym Facility 6" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">MEMBERSHIP PLANS</span>
+                <h2 class="section-title">CHOOSE YOUR <span class="text-gradient">PLAN</span></h2>
+                <p class="section-subtitle">We have designed flexible membership plans to suit your lifestyle and
+                    fitness needs.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Plan 1 -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Basic</h3>
+                        <div class="plan-price">$29<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Standard Equipment Access</li>
+                        <li><i class="fas fa-check"></i> 1 Free Training Session</li>
+                        <li><i class="fas fa-check"></i> Locker Room Access</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Group Classes</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Spa & Sauna</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Choose Plan</a>
+                </div>
+                <!-- Plan 2 (Highlighted) -->
+                <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Professional</h3>
+                        <div class="plan-price">$59<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Equipment Access</li>
+                        <li><i class="fas fa-check"></i> 4 Free Training Sessions</li>
+                        <li><i class="fas fa-check"></i> Unlimited Group Classes</li>
+                        <li><i class="fas fa-check"></i> Locker Room & Spa</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Private Nutritionist</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Choose Plan</a>
+                </div>
+                <!-- Plan 3 -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Elite</h3>
+                        <div class="plan-price">$99<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> All Access (Anytime/Anywhere)</li>
+                        <li><i class="fas fa-check"></i> Unlimited Training Sessions</li>
+                        <li><i class="fas fa-check"></i> Private VIP Spa & Sauna</li>
+                        <li><i class="fas fa-check"></i> Monthly Nutrition Consultation</li>
+                        <li><i class="fas fa-check"></i> Personal Nutrition Plan</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">TESTIMONIALS</span>
+                <h2 class="section-title">WHAT OUR <span class="text-gradient">MEMBERS SAY</span></h2>
+            </div>
+            <div class="testimonial-slider" data-aos="fade-up">
+                <div class="testimonial-container" id="testimonial-container">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card active">
+                        <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="test-text">"The environment at IRON CORE is truly inspiring. The trainers are highly
+                            professional, and the facilities are world-class. I've seen incredible results in just 3
+                            months!"</p>
+                        <div class="test-user">
+                            <img src="https://i.pravatar.cc/150?u=jon" alt="User 1" class="test-img" loading="lazy">
+                            <div class="test-info">
+                                <h4 class="test-name">James Wilson</h4>
+                                <div class="test-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="test-text">"Best gym I've ever joined. The equipment is always clean and functional.
+                            The personal training I received transformed my approach to fitness and nutrition."</p>
+                        <div class="test-user">
+                            <img src="https://i.pravatar.cc/150?u=sarah" alt="User 2" class="test-img" loading="lazy">
+                            <div class="test-info">
+                                <h4 class="test-name">Sarah Jenkins</h4>
+                                <div class="test-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="test-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="test-text">"Premium experience all around. From the glass-walled weight rooms to the
+                            luxury sauna, IRON CORE makes me look forward to every workout."</p>
+                        <div class="test-user">
+                            <img src="https://i.pravatar.cc/150?u=mike" alt="User 3" class="test-img" loading="lazy">
+                            <div class="test-info">
+                                <h4 class="test-name">Michael Brown</h4>
+                                <div class="test-stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slider Controls -->
+                <div class="testimonial-controls">
+                    <button id="prev-test" class="slider-btn" aria-label="Previous Testimonial"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots" id="testimonial-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button id="next-test" class="slider-btn" aria-label="Next Testimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h2 class="contact-title">GET IN <span class="text-gradient">TOUCH</span></h2>
+                    <p>Have questions? We're here to help. Contact us to schedule a visit or learn more about our
+                        programs.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <div class="contact-text">
+                                <h4>Our Location</h4>
+                                <p>123 Elite Fitness Ave, Muscle Bay, CA 90210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone-alt"></i></span>
+                            <div class="contact-text">
+                                <h4>Phone Number</h4>
+                                <p>+1 (555) 000-POWER</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <div class="contact-text">
+                                <h4>Email Address</h4>
+                                <p>info@ironcoregym.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-map" id="map">
+                        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80&w=800"
+                            alt="Map View" loading="lazy">
+                        <div class="map-overlay">
+                            <span>IRON CORE GYM HQ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form action="#" class="contact-form" id="gym-contact-form">
+                        <h3 class="form-title">Send a Message</h3>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Program of Interest</label>
+                            <select id="program">
+                                <option value="muscle">Muscle Gain</option>
+                                <option value="fatloss">Fat Loss</option>
+                                <option value="strength">Strength Training</option>
+                                <option value="cardio">Cardio & HIIT</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell us about your fitness goals..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col col-about">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+                        <span class="logo-text">IRON<span>CORE</span></span>
+                    </a>
+                    <p>Iron Core is more than just a gym. It's a community dedicated to pushing limits, breaking
+                        barriers, and achieving greatness.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#trainers">Trainers</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#">Bodybuilding</a></li>
+                        <li><a href="#">Weight Loss</a></li>
+                        <li><a href="#">Powerlifting</a></li>
+                        <li><a href="#">HIIT Training</a></li>
+                        <li><a href="#">Yoga & Mobility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest fitness tips and exclusive offers.</p>
+                    <form class="footer-newsletter">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IRON CORE Fitness. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="tooltip">Contact Experts</span>
+    </a>
+
+    <!-- Lightbox (Preview) -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img src="" alt="Enlarged Image" id="lightbox-img">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <!-- Custom Cursor Elements --><div class="cursor-dot"></div><div class="cursor-outline"></div></body>
+
+</html>
